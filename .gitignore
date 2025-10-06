@@ -1,0 +1,37 @@
+# Build directories
+build/
+bin/
+obj/
+out/
+
+# Qt / CMake generated
+*.qrc.depends
+*.moc
+*.qmlc
+*.obj
+*.exe
+*.dll
+*.pdb
+*.user
+*.cache
+*.autogen/
+CMakeFiles/
+CMakeCache.txt
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Documentation (Doxygen output)
+docs/
+*.html
+*.tex
+*.pdf
+*.svg
+*.log
+
+# Misc
+*.zip
+*.7z
+*.rar
